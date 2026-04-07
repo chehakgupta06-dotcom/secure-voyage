@@ -1,0 +1,37 @@
+/* App.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url("C:\Users\cheha\OneDrive\Desktop\secure-voyage\secure-voyage\public\car.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: forestgreen;
+  min-height: 100vh;
+  overflow-x: hidden;
+  animation: fadeInBody 1.5s ease-in;
+  opacity: 0.8; /* Adjust opacity here */
+ z-index:-1;
+}
+
+.container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  background: #a5d6a7; /* Soft green background */
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 100, 0, 0.15);
+}
+
+button {
+  background-color: #66bb6a;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #43a047;
+}
